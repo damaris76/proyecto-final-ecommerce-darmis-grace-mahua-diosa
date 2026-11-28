@@ -1,74 +1,45 @@
 <!DOCTYPE html>
-<html lang="ES">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="../estilos/formulario.css">
   </head>
   <body>
-  <header>
+  <header></header>
 
-  <main>
-   <h1>en construccion</h1>
+  <main> 
+   
     <a href="../index.html">volver</a>
          
-    <section class="seccion formulario">
+  <section class="seccion formulario">
              
       <form action="https://formspree.io/f/mkjgpepb" method="post" enctype="multipart/form-data">
-         <fieldset>
-            <legend>Forma parte de nuestra empresa</caption>
-
-              <table>
+        <fieldset>
+        
+          <legend>se parte de nuestra empresa</legend>
+          <div class="campo-grupo">
+              
+               <label for="nombre">Nombre:</label>
+               <input type="text" id="nombre" placeholder=" ej.Maria"name="nombre" required>
                
-                <tbody>
-                <tr>
-                   <td>
-                    <label for="nombre">Nombre:</label>
-                   <input type="text" id="nombre" name="nombre">
-                    </td>
-                </tr>
-                <tr>
-                   <td>
-                <label for="Apellido">Apellido:</label>
-                <input type="text" id="apellido" name="apellido">
-                </td>
-              </tr>
-                <tr>
-                    <td>
-                    <label for="email">Correo electronico:</label>
-                    <input type="email" id="email" name="email">
-                  </td>
-                </tr>
-                <tr>
-                    <td>
-                    <label for="file">Archivo:</label>
-                    <input type="file" id="file" name="file">
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-
-                    <label for="descripcion">descripcion</label>
-            
-                    </td>
-             </tr>
-             <tr>
-                <td>
-             <textarea id="descripcion" name="mensaje" rows="4" cols="50"></textarea>
-                </td>
-             </tr>
-              <tr>
-                <td>
-                    
-                    <input type="submit" id="submit">
-                    <input type="reset" id="reset">
-                </td>
-              </tr>
-                </tbody>
-             </table>
-    </fieldset>
-    </form>
-  </section>
-</main>
-</body>
- </html>
+                       <label for="apellido">Apellido:</label>
+                       <input type="text" id="apellido" placeholder="ej.perez.."name="apellido" required>
+                       
+                <label for="email">Correo electronico:</label>
+                <input type="email" id="email"placeholder="correo.." name="correo_electronico" required>
+                
+            <label for="file">Archivo: </label>
+            <input type="file" id="file" name="file">
+           
+            <label for="descripcion">Mensaje: </label>
+            <textarea id="descripcion"placeholder="escribi tu menssaje aca.." name="mensaje" rows="4" cols="50"></textarea>
+          </div>
+        
+           <div class="grupo-boton">
+             <input type="submit" id="submit" value="Enviar">
+             <input type="reset" id="reset" value="limpiar">
+            </div>
+          
+       </fieldset>

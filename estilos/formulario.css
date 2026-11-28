@@ -1,1 +1,57 @@
+   
+        /* main grid para organizar*/
+main{
 
+ display: grid;
+  min-height: 100vh;          /* Hace que el contenedor ocupe todo el alto de la pantalla */
+  place-content:space-between start;
+  background-color: #f8eafa;  /* Un fondo gris claro opcional para que resalte tu tarjeta blanca */
+  gap: 30px;
+}
+
+
+ /*estilos para el formulario de envio */
+   
+   /* contenedor hoja de formulario*/
+.formulario{
+  max-width: 600px;
+  margin: 30px auto;
+  background-color: #f3f0f0; /* Caja blanca para el formulario */
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(248, 245, 245, 0.05);
+}
+
+
+
+.campo-grupo {                 /* contenedor principal datos*/
+  display: flex;
+  flex-direction:column;
+  gap: 15px;
+  background-color: #f8f5f5;
+}
+ 
+
+
+                             /* estilos equitetas letras */
+ 
+.campo-grupo label {
+   font-weight: bold;  
+   color:#7e7c7c;
+   font-family:Arial, Helvetica, sans-serif;
+   margin-bottom: -5px;
+}
+
+                                  /* estilo cajas pequeñas */
+.campo-grupo input[type="text"],
+.campo-grupo input[type="email"],
+.campo-grupo textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #f0e9f0;
+  border-radius: 4px;
+  background-color: #ffffff;
+  font-size: 14px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
