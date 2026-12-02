@@ -1,0 +1,36 @@
+/*Ajustamos tamaño de imagenes de productos para que no se deformen*/
+
+.botas3,.botas4,.zapato,.zapato2,.jeans1,.cartera1,.falda,.pulsera{
+    width: 100%;
+    height: 360px;
+    object-fit:contain;
+}
+
+
+.descripcion{
+   padding: 20px;
+   display: flex;
+   flex-direction: column;
+   text-align: center;
+}
+.descripcion h4{
+   font-family: "playfair display",serif;
+   font-size: 1.4rem;
+   margin-bottom: 10px;
+   color: #e22f2f;
+}
+.productos-descripcion p{
+   font-size: 0.95rem;
+   color:#161515;
+   margin-bottom: 15px;
+   line-height: 1.4;
+   flex-grow: 1;
+}
+  /* precio destacado*/
+  .precio{
+   font-size: 1.25rem;
+   font-weight: 700;
+   color: #3f741b;
+   display: block;
+   margin-bottom: 15px;
+  }
