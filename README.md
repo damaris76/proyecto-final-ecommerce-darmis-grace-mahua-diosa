@@ -6,7 +6,7 @@ Este proyecto es mi primera  página web básica que estoy  desarrollando  como 
  
  Tecnologias Utilizadas:
 
-  HTML5 Semántico: Organize mediante etiquetas semánticas:<header>,<nav>, <main>, <section>, <article> y <footer>, contenido multimedia, accesibilidad (alt) y optimización básica SEO (<meta>).
+  HTML5 Semántico: Organize mediante etiquetas semánticas: header,nav, main, section, article y footer, contenido multimedia, accesibilidad (alt) y optimización básica SEO meta.
   CSS3: Con diseño responsivo adaptable a distintos dispositivos mediante Flexbox, CSS Grid, Media Queries, tipografías de Google Fonts (Lora) y animaciones visuales.JavaScript: Manipulación dinámica del DOM, modo oscuro/claro , vista ampliada de productos, validación de formulario de contacto (conectado a Formspree), consumo de API REST (FakeStore API) con fetch y carrito de compras interactivo con localStorage.
 
   Objetivo del Proyecto.
