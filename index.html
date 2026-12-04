@@ -3,36 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>mi primer pagina web</title>
+    <meta name="description" content="Tienda de moda y accesorios Style Elegance">
+    <title>Style Elegance | Tienda Online</title>
      <link rel="stylesheet" href="styles.css">    
 
    <link rel="preconnect" href="https://fonts.googleapis.com">
    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+   <link href="https://googleapis.com" rel="stylesheet">
    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
     
     <!--Aca empieza header-->
 <header>
+
+
   <nav class="nav_contenedor_principal">
      
        <div id="titulo_principal">
          <a href="index.html">
           <img src="imagen/logo2.png" class="logo" alt="logo talento tech" width="90px" height="90px">
            </a>
-           <h1>STYLE ELEGANCE!</h1>
+           <h1>STYLE ELEGANCE</h1>
          </div>
        <ul  class="menu-navegacion">
-         <li><a href="index.html">inicio</a></li>
-         <li><a href="pages/producto.html">productos</a></li>
-         <li><a href="pages/50%OF.html" style="color:rgb(177, 3, 3) !important;">50%OFF</a></li>
-         <li><a href="pages/contacto.html">contacto</a></li>
+         <li><a href="index.html">Inicio</a></li>
+         <li><a href="pages/producto.html">Productos</a></li>
+         <li><a href="pages/50%OFF.html" style="color:rgb(177, 3, 3) !important;">50%OFF</a></li>
+         <li><a href="pages/contacto.html">Contacto</a></li>
          
          <li>
               <a href="pages/carrito.html"><i class="fas fa-shopping-cart"></i></a>
           </li>
-         <li><a href="#">acerca de </a></li>
+         <li>
+            <a href="#">Usuario </a>
+          </li>
+            <li>
+             <button id="btn-cambiar-color" aria-label="Cambiar color de fondo">
+             <i class="fa-solid fa-moon"></i>
+             </button>
+             </li>
 
          </ul>
    </nav>
@@ -45,15 +55,18 @@
             <!---seccion hero ---->
         
       <section class="hero">
-           
-           <div class="hero-sub" id="fondo_de_imagen"> 
-           </div> 
-           <div class="hero-overlay">
-            <h2 class="eyebrow">EL CAMBIO<br>QUE NECESITAS</br></h2>
+   <div class="hero-sub" id="fondo_de_imagen">
+      <div class="onda-humo humo-1"></div>
+      <div class="onda-humo humo-2"></div>
+     <img src="imagen/moda1.jpg" alt="Style Elegance" class="imagen-hero-style">
+   </div>
+
+            <div class="hero-overlay">
+            <h2 class="eyebrow"> ¡STYLE! <br>EL CAMBIO<br>QUE NECESITAS</h2>
             <h2>OFERTAS IMPERDIBLES</h2>
-            <h4 class="discount"></h4>EN TODOS LOS PRODUCTOS <strong>HASTA EL  70% DESCUENTOS</strong></h4>
-            <p>suscribite y te regalamos 300 puntos descuentos</p>
-            <button class="myButton" href="#contacto">COMPRAR</button>
+            <h4 class="discount"> EN TODOS LOS PRODUCTOS <strong>HASTA EL  70% DESCUENTOS</strong></h4>
+            <p>suscribite y te regalamos 300 puntos en descuentos</p>
+            <a class="myButton" href="pages/producto.html">COMPRAR</a>
             </div>
   
       </section>
@@ -74,7 +87,7 @@
                     <p> Una Colección creada para acompañarte todos los dias</p>
                     <span  class="destacado">$ 150.000</span>
                     <button class="boton-comprar">
-                        agregar al carrito<i class="fas fa-shopping"></i>
+                        Agregar al carrito<i class="fas fa-shopping"></i>
                      </button>
                    </div>
                  </div>
@@ -88,7 +101,7 @@
                   <p>Vestidos pensados para destacar con una estetica moderna y sofisticada</p>
                   <span class="precio-destacado">$ 100.000</span>
                   <button class="boton-comprar">
-                    agregar al carrito<i class="fas fa-shopping"></i>
+                    Agregar al carrito<i class="fas fa-shopping"></i>
                   </button>
                 </div>
               </div>    
@@ -102,7 +115,7 @@
                   <p>Diseños con caracter para quienes convierten cada look en una declaración</p>
                   <span class="precio-destacado">$ 250.000</span>
                   <button class="boton-comprar">
-                    agregar al carrito<i class="fas fa-shopping"></i>
+                    Agregar al carrito<i class="fas fa-shopping"></i>
                   </button>
                 </div>
                </div>
@@ -115,7 +128,7 @@
                 <p>Una eleccion sofisticada para destacar todos los dias</p>
                 <span class="precio-destacado">$130.000</span>
                 <button class="boton-comprar">
-                  agregar al carrito<i class="fas fa-shopping"></i>
+                  Agregar al carrito<i class="fas fa-shopping"></i>
                 </button>
               </div>
             </div>
@@ -152,8 +165,8 @@
 
    </main>
            <!----------seccion media query-->
-    <section class="contacto" id="contacto">
-      <div class="contacto-contenedor">
+  <section class="contacto" id="contacto">
+    <div class="contacto-contenedor">
 
         <div class="contacto-info">
           <h2>Ponete en contacto</h2>
@@ -173,7 +186,8 @@
            <button type="submit" class="myButton" style="width: 100%;margin-top:10px;">Enviar mensaje</button>
         </form>
        </div>
-      </section>
+    </div> 
+  </section>
 
  
   <footer class="section-pag1">
@@ -186,12 +200,34 @@
 
 
        </div>
+
+          <div class="medios-pago">
+  <h4>Medios de pago</h4>
+  <i class="fab fa-cc-visa" title="Visa"></i>
+  <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+  <i class="fab fa-cc-amex" title="American Express"></i>
+  <i class="fab fa-cc-paypal" title="PayPal"></i>
+  <i class="fas fa-credit-card" title="Tarjeta de crédito/débito"></i>
+  <i class="fas fa-money-bill-wave" title="Efectivo / Transferencia"></i>
+   </div>
+    
+    <div class="envios">
+  <h4>Envíos</h4>
+  <i class="fas fa-truck" title="Envíos a todo el país"></i>
+  <i class="fas fa-shipping-fast" title="Envío rápido"></i>
+  <i class="fas fa-box-open" title="Entrega segura"></i>
+    </div>
+
     <p>© 2026 Mi Sitio Web. Todos los derechos reservados.</p>
 
   </footer>
            
         
-
+ <script src="js/script.js"></script>
     
+
+ <button id="btn-bajar" title="Ir al final"><i class="fas fa-arrow-down"></i></button>
+
+
  </body>
  </html>

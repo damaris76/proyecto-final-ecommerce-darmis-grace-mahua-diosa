@@ -1,2 +1,73 @@
-/* estilos para icono de carrito*/
 
+
+/* Organiza las tarjetas a la izquierda y el resumen al centro-derecha */
+.carrito-pagina {
+    display: flex;
+    align-items: flex-start; /* Centra el cuadro del resumen verticalmente */
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+
+
+
+
+
+/* Ubicacion de  las tarjetas del carrito en Grid */
+#lista-carrito {
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    padding: 0 ;
+    background-color: #ffffff;
+    flex: 1;
+    min-width:0;
+    margin:0;
+    
+
+}
+
+
+
+
+/*cuadro para el resumen de compra */
+.resumen-carrito {
+    width: 320px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 30px;       /* <-- para dejarlo  a 30px del borde superior */
+    margin: 0;
+    padding: 25px;
+    background-color: #f3ebf2;
+    border: 1px solid #f0d8e6;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align:center;
+}
+
+/* En celulares lo vuelve a poner uno debajo del otro */
+@media (max-width: 768px) {
+    .carrito-pagina {
+        flex-direction: column;
+    }
+    .resumen-carrito {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+#btn-bajar {
+  position: fixed;
+  top: 110px;
+  right: 25px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: #111111;
+  color: #ffffff;
+  border: 2px solid #f0d8e6;
+  cursor: pointer;
+  z-index: 1000;
+}

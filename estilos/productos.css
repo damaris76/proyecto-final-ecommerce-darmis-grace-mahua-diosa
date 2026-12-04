@@ -1,36 +1,254 @@
-/*Ajustamos tamaño de imagenes de productos para que no se deformen*/
 
-.botas3,.botas4,.zapato,.zapato2,.jeans1,.cartera1,.falda,.pulsera{
+.nav_contenedor_principal {
+    display:flex;
+    justify-content: space-between;/*menu va hacia la derecha */
+    padding: 10px 30px;
+    margin: 0;
+    background-color:rgb(252, 215, 245);
+    font-size:25px; 
+    gap: 15px;
+    align-items:center;           /*centra todo vertical*/
+}
+
+
+
+/*caja contenedora del menu-productos*/
+    .menu-navegacion {
+      display:flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 15px;
+    }
+/* estilo de letra del menu-productos*/
+.menu-navegacion a {
+    text-decoration:none;
+    color: rgb(64, 119, 190);
+    font-weight:bold;
+    font-style: italic;
+    font-size:  22px;
+}
+ .menu-navegacion a:hover {
+    color:  rgb(243, 238, 238);
+    display: inline-block;
+    transform: translateY(-2px);
+    transition:transform 0.2s ease,color 0.2s ease;
+}
+
+             /*    media query  para el navegador*/
+
+      @media ( max-width:768px){
+      .nav_contenedor_principal{
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 15px;
+        text-align: center;
+      }
+
+      .menu-navegacion{
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+       }
+     }       
+
+
+
+/*Ajuste tamaño de imagenes de productos para que no se deformen*/
+
+
+.botas3,.botas5,.zapato,.zapato2,.jeans1,.cartera1,.falda,.pulsera,.conjunto {
     width: 100%;
-    height: 360px;
+    height: 150px;
     object-fit:contain;
+    margin: 0;
+    padding: 0 ;
+    display: block;
 }
 
 
 .descripcion{
-   padding: 20px;
+   padding: 8px;
    display: flex;
    flex-direction: column;
    text-align: center;
 }
 .descripcion h4{
-   font-family: "playfair display",serif;
-   font-size: 1.4rem;
-   margin-bottom: 10px;
-   color: #e22f2f;
+   font-family: "Lora", serif;
+   font-size: 1.2rem;
+   margin: 5px 0;
+   color: #3f741b;
 }
-.productos-descripcion p{
-   font-size: 0.95rem;
+.descripcion p{
+   font-size: 0.85rem;
    color:#161515;
-   margin-bottom: 15px;
-   line-height: 1.4;
+   margin-bottom: 8px;
+   line-height: 1.3;
    flex-grow: 1;
 }
   /* precio destacado*/
   .precio{
-   font-size: 1.25rem;
+   font-size: 1.15rem;
    font-weight: 700;
    color: #3f741b;
    display: block;
-   margin-bottom: 15px;
+   margin-bottom: 8px;
   }
+
+
+/* tarjetas individuales*/
+
+.contenedor-grid-productos{
+   
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    }
+
+
+/*diseños de cada tarjeta */
+
+ .producto {
+    flex:1 1 300px;
+    max-width: 260px;
+    border: 1px solid #f3ebf3;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    background-color: hsl(330, 30%, 96%);
+    height:auto;
+    display:block;
+    min-height: 0;
+    padding: 0;
+    cursor: pointer;
+
+     
+}
+
+.producto:hover{
+   transform: translateY(-5px);
+  
+}
+.producto img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin: 0 0 10px 0;
+    display: block;
+    
+    
+}
+
+.producto .productos {
+    padding: 5px 0 0 0;
+    margin: 0;
+    display: block;
+    height: auto
+}
+
+
+/* Posicione el enlace como referencia */
+.enlace-carrito {
+    position: relative;
+    display: inline-block;
+    padding-right: 10px;
+}
+
+/* Coloque  el contador encima del ícono */
+#contador-carrito {
+    position: absolute;
+    top: -8px;
+    right: -2px;
+    background-color: #3dd169;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    font-style: normal;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Fondo oscuro detrás de la ventana emergente */
+.modal-oculto {
+   display: none;
+}
+
+.modal-visible {
+   display: flex;
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background-color: rgba(0, 0, 0, 0.7);
+   justify-content: center;
+   align-items: center;
+   z-index: 1000;
+}
+
+/* Tarjeta aumentada en el centro */
+.modal-contenido {
+   background-color: #ffffff;
+   padding: 25px;
+   border-radius: 12px;
+   max-width: 420px;
+   width: 90%;
+   text-align: center;
+   position: relative;
+   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+   animation: zoomIn 0.25s ease;
+}
+
+@keyframes zoomIn {
+   from { transform: scale(0.8); opacity: 0; }
+   to { transform: scale(1); opacity: 1; }
+}
+
+.modal-contenido img {
+   max-width: 240px;
+   max-height: 240px;
+   object-fit: cover;
+   border-radius: 8px;
+   margin-bottom: 15px;
+}
+
+.modal-contenido h2 {
+   font-size: 1.4rem;
+   margin-bottom: 10px;
+   color: #222;
+}
+
+.modal-contenido p {
+   font-size: 1rem;
+   color: #555;
+   line-height: 1.5;
+   margin-bottom: 15px;
+}
+
+/* Botón X para cerrar */
+.btn-cerrar-modal {
+   position: absolute;
+   top: 10px;
+   right: 15px;
+   background: none;
+   border: none;
+   font-size: 1.8rem;
+   color: #8a1568;
+   cursor: pointer;
+}
+
+
+
+  /* estilo para medios de pago*/
+
+  .medios-pago i, .envios i { font-size: 28px; margin: 0 8px; }
+

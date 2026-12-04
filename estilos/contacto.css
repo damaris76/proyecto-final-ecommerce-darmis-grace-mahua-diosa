@@ -1,0 +1,10 @@
+.nav_contenedor_principal {
+    display:flex;
+    justify-content: space-between;/*menu va hacia la derecha */
+    padding: 10px 30px;
+    margin: 0;
+    background-color: rgb(330, 30%, 96%);
+    font-size:25px; 
+    gap: 15px;
+    align-items:center;           /*centra todo vertical*/
+}
